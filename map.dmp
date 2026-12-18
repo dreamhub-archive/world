@@ -1,0 +1,134 @@
+"a" = (/turf/Wall2,/area)
+"b" = (/turf/Wall,/area)
+"c" = (/obj/TV,/turf/Wall,/area)
+"d" = (/obj/Counter3,/turf,/area)
+"e" = (/turf,/area)
+"f" = (/mob/bartender,/turf,/area)
+"g" = (/obj/Counter4,/turf,/area)
+"h" = (/obj/Counter1,/turf,/area)
+"i" = (/obj/Counter,/turf,/area)
+"j" = (/obj/Counter2,/turf,/area)
+"k" = (/obj/Chair{dir = 1},/obj/Chairu,/turf,/area)
+"l" = (/obj/Chairu,/turf,/area)
+"m" = (/obj/Chair,/turf,/area)
+"n" = (/obj/Chair{dir = 4},/turf,/area)
+"o" = (/obj/Table,/turf,/area)
+"p" = (/obj/Chair{dir = 8},/turf,/area)
+"q" = (/turf,/area/leavepub)
+"r" = (/turf,/area/enterpub)
+"s" = (/obj/sign2,/turf/Wall,/area)
+"t" = (/turf/Mall,/area)
+"u" = (/turf/Water,/area)
+"v" = (/turf/Mall,/area/enterarea2)
+"w" = (/turf,/area/enterdisco)
+"x" = (/obj/sign1,/turf/Wall,/area)
+"y" = (/turf/Mall,/area/exitarea2)
+"z" = (/turf/Discoland,/area)
+"A" = (/mob/fred,/turf,/area)
+"B" = (/mob/bob,/turf,/area)
+"C" = (/turf,/area/leavedisco)
+"D" = (/obj/TV,/turf,/area)
+
+(1,1,1) = {"
+aaaaaaaaaa
+abcbbbbbba
+adeeefeega
+ahiiiiiija
+aeklkklkea
+aemeeeemea
+anopeenopa
+aeleeeelea
+aaaaaeaaaa
+bbbbbqbbbb
+"}
+
+(1,1,2) = {"
+aaaaaaraaa
+bbbbbstsbb
+uuuutttttv
+uuuttttttv
+uutttttttv
+uuutttttuv
+uuuutttuuu
+uuuuuuuuuu
+aaaaaaaaaa
+bbbbbbbbbb
+"}
+
+(1,1,3) = {"
+aaaawwaaaa
+bbbxttxbbb
+yttttttuuu
+yttttttttu
+yttttttuuu
+yuttttttuu
+uuuttttuuu
+uuuutuuuuu
+aaautuaaaa
+bbbutubbbb
+"}
+
+(1,1,4) = {"
+aaaaaaaaaa
+abbbbbbbba
+azzzzzzzza
+azzzzzzzza
+azzzzzzzza
+aaaazzaaaa
+abbbeebbba
+aeAdeegBea
+aaaaeeaaaa
+bbbbCCbbbb
+"}
+
+(1,1,5) = {"
+aaautuaaaa
+abbutubbba
+auuutuuuua
+auttttttua
+autuuuuuua
+auttttttua
+auuututuua
+auuttuttta
+aaataaaata
+bbbtbbbbeb
+"}
+
+(1,1,6) = {"
+aaaaaaaaea
+abbbbbbbea
+aeDeeeeeea
+aeeeeeeeea
+aeeeeemeea
+aeeeenopea
+aeeeeeleea
+aeeeeeeeea
+aaaaaaaaaa
+bbbbbbbbbb
+"}
+
+(1,1,7) = {"
+aaataaaaaa
+abbtbbbbba
+auututuuua
+atuutuutua
+aututututa
+atutututua
+atututuuta
+autuuutuua
+aaaaaataaa
+bbbbbbtbbb
+"}
+
+(1,1,8) = {"
+eeeeeeeeee
+eeeeeeeeee
+eeeeeeeeee
+eeeeeeeeee
+eeeeeeeeee
+eeeeeeeeee
+eeeeeeeeee
+eeeeeeeeee
+eeeeeeeeee
+eeeeeeeeee
+"}
